@@ -39,18 +39,35 @@ void reverse_text() {
     (void)rev;
 }
 
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
 extern "C" int subtle_summit();
-extern "C" void lunar_vale();
-extern "C" void quiet_crescent();
-extern "C" void hidden_thicket();
+extern "C" void sable_maple();
+extern "C" void noble_boulder();
+extern "C" void golden_thorn();
+extern "C" void clever_compass();
 
 int main() {
     sort_small();
     factorial_sum();
     digit_sum();
     reverse_text();
-    lunar_vale();
-    quiet_crescent();
-    hidden_thicket();
+    small_factorial();
+    merge_text();
+    sable_maple();
+    noble_boulder();
+    golden_thorn();
+    clever_compass();
     return subtle_summit();
 }
