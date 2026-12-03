@@ -45,18 +45,9 @@ void small_factorial() {
     (void)result;
 }
 
-void merge_text() {
-    std::string a = "quiet";
-    std::string b = "stone";
-    std::string joined = a + "_" + b;
-    (void)joined;
-}
-
 extern "C" int subtle_summit();
-extern "C" void sable_maple();
-extern "C" void noble_boulder();
-extern "C" void golden_thorn();
-extern "C" void clever_compass();
+extern "C" void eager_ember();
+extern "C" void sable_vale();
 
 int main() {
     sort_small();
@@ -64,10 +55,7 @@ int main() {
     digit_sum();
     reverse_text();
     small_factorial();
-    merge_text();
-    sable_maple();
-    noble_boulder();
-    golden_thorn();
-    clever_compass();
+    eager_ember();
+    sable_vale();
     return subtle_summit();
 }
